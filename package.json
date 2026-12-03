@@ -1,0 +1,20 @@
+{
+  "name": "zentabs",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Zen Browser extension that auto-closes tabs after 12 hours without use",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "lint": "eslint . && web-ext lint --self-hosted",
+    "security": "npm audit --audit-level=moderate && eslint . && web-ext lint --self-hosted --warnings-as-errors",
+    "build": "web-ext build --overwrite-dest --ignore-files package.json package-lock.json eslint.config.js test SECURITY.md README.md",
+    "start": "web-ext run"
+  },
+  "devDependencies": {
+    "eslint": "^10.16.0",
+    "eslint-plugin-no-unsanitized": "^4.1.5",
+    "globals": "^17.15.0",
+    "web-ext": "^10.8.0"
+  }
+}

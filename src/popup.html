@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>ZenTabs</title>
+  <link rel="stylesheet" href="common.css">
+  <style>body { width: 340px; }</style>
+</head>
+<body>
+  <h1>ZenTabs</h1>
+  <label class="row"><input type="checkbox" id="enabled"> Auto-close idle tabs</label>
+  <div class="muted" id="summary"></div>
+
+  <h2>Closing next</h2>
+  <ul id="upcoming"></ul>
+  <div class="muted" id="upcoming-empty" hidden>No tabs are scheduled to close.</div>
+
+  <h2>Recently auto-closed</h2>
+  <ul id="history"></ul>
+  <div class="muted" id="history-empty" hidden>Nothing closed yet.</div>
+
+  <p><button id="clear">Clear list</button> <button id="options">Settings…</button></p>
+  <script src="popup.js" type="module"></script>
+</body>
+</html>

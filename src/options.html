@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>ZenTabs settings</title>
+  <link rel="stylesheet" href="common.css">
+</head>
+<body>
+  <h1>ZenTabs settings</h1>
+  <label class="row"><input type="checkbox" id="enabled"> Auto-close idle tabs</label>
+  <label class="row">Close tabs after <input type="number" id="hours" min="0.25" max="720" step="0.25"> hours without use</label>
+
+  <h2>Never close</h2>
+  <label class="row"><input type="checkbox" id="skipPinned"> Pinned tabs and Zen Essentials</label>
+  <label class="row"><input type="checkbox" id="skipAudible"> Tabs playing audio</label>
+  <label class="row"><input type="checkbox" id="skipGrouped"> Tabs in a tab group</label>
+  <label for="allowlist">Sites (one per line, subdomains included):</label>
+  <textarea id="allowlist" placeholder="mail.google.com&#10;github.com"></textarea>
+
+  <h2>Timing</h2>
+  <label class="row"><input type="checkbox" id="pauseWhileAsleep"> Don't count time while the computer is asleep</label>
+  <p class="muted">Time the browser is closed never counts: every tab gets a fresh 12-hour window (or your setting) when Zen starts.
+     The tab you're looking at in each window is never closed.</p>
+
+  <p><button id="save">Save</button> <span id="saved" class="muted"></span></p>
+  <script src="options.js" type="module"></script>
+</body>
+</html>
