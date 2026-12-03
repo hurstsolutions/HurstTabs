@@ -17,10 +17,10 @@ Run on every push and pull request, and **weekly on a schedule**:
 | Check | Tool |
 |---|---|
 | Dependency vulnerabilities | `npm audit` + Dependabot alerts and updates |
-| Code scanning | GitHub CodeQL (`security-extended` queries) |
+| Code scanning | GitHub CodeQL (`security-extended` queries); the job fails on any finding |
 | DOM-injection sinks, eval | ESLint + `eslint-plugin-no-unsanitized` |
 | Extension manifest/API misuse | Mozilla `addons-linter` via `web-ext lint` |
-| Committed secrets | GitHub secret scanning + push protection |
+| Committed secrets | `.gitignore` excludes `.env`, build artifacts. GitHub secret scanning needs a public repo or Advanced Security |
 
 Locally: `npm run security`.
 
