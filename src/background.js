@@ -1,6 +1,6 @@
 import { DEFAULTS, HOUR_MS, sanitizeSettings, selectTabsToClose, isReopenableUrl } from "./policy.js";
 
-const ALARM = "zentabs-tick";
+const ALARM = "hursttabs-tick";
 const TICK_MINUTES = 5;
 const SLEEP_GAP_MS = TICK_MINUTES * 3 * 60 * 1000;
 
@@ -8,7 +8,7 @@ const SLEEP_GAP_MS = TICK_MINUTES * 3 * 60 * 1000;
 let queue = Promise.resolve();
 function locked(fn) {
   const run = queue.then(fn, fn);
-  queue = run.catch((e) => console.error("ZenTabs:", e));
+  queue = run.catch((e) => console.error("HurstTabs:", e));
   return run;
 }
 

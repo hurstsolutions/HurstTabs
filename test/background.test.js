@@ -33,7 +33,7 @@ const mk = (id, extra = {}) => ({ id, windowId: 1, active: false, pinned: false,
 tabs = [mk(1, { active: true }), mk(2), mk(3, { pinned: true }), mk(4, { url: "about:config" })];
 
 await import("../src/background.js");
-const tick = () => listeners.alarm({ name: "zentabs-tick" });
+const tick = () => listeners.alarm({ name: "hursttabs-tick" });
 const advance = async (ms, step = 5 * 60_000) => { for (let t = 0; t < ms; t += step) { now += step; await tick(); } };
 const msg = (m) => listeners.message(m, { id: "me", url: "moz-extension://me/src/popup.html" });
 

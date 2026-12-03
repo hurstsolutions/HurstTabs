@@ -35,5 +35,5 @@ jobs:
         run: npm run build
       - uses: actions/upload-artifact@v4
         with:
-          name: zentabs-xpi
+          name: hursttabs-xpi
           path: web-ext-artifacts/*.zip

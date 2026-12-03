@@ -1,11 +1,11 @@
-# ZenTabs
+# HurstTabs
 
-A [Zen Browser](https://zen-browser.app) extension that automatically closes tabs you haven't used in **12 hours** (configurable). It also works in Firefox, since Zen is built on Firefox.
+A browser extension for [Zen Browser](https://zen-browser.app) that automatically closes tabs you haven't used in **12 hours** (configurable). It also works in Firefox, since Zen is built on Firefox. HurstTabs is an independent project and is not affiliated with Zen Browser or Mozilla.
 
 ## How it works
 
 - Each tab's timer resets whenever you switch to it, navigate in it, or its audio starts or stops.
-- Every 5 minutes, ZenTabs closes tabs that have gone longer than the limit without use.
+- Every 5 minutes, HurstTabs closes tabs that have gone longer than the limit without use.
 - **Never closed:** the tab you're viewing in each window, pinned tabs and Zen Essentials, tabs playing audio, private-window tabs, and sites on your allowlist. You can also exempt tabs in tab groups.
 - **Fair timing:** time the browser is closed never counts. When Zen starts, every tab gets a fresh window. Time the computer is asleep doesn't count either (you can turn this off).
 - The toolbar popup lists the tabs that will close next, with a **Keep** button that resets a tab's timer. It also lists recently auto-closed tabs, with a **Reopen** button.
@@ -38,3 +38,7 @@ npm run build      # package to web-ext-artifacts/
 ```
 
 See [SECURITY.md](SECURITY.md) for the security design and the automated checks.
+
+## License
+
+[MIT](LICENSE)

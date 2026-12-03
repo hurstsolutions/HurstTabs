@@ -1,12 +1,12 @@
 {
   "manifest_version": 3,
-  "name": "ZenTabs – Auto Close Idle Tabs",
-  "short_name": "ZenTabs",
+  "name": "HurstTabs – Auto Close Idle Tabs",
+  "short_name": "HurstTabs",
   "version": "1.0.0",
-  "description": "Automatically closes tabs you haven't used in 12 hours (configurable). Built for Zen Browser; works in Firefox.",
+  "description": "Automatically closes tabs you haven't used in 12 hours (configurable). Made for Zen Browser and Firefox; not affiliated with either.",
   "browser_specific_settings": {
     "gecko": {
-      "id": "zentabs@hurstsolutions.github.io",
+      "id": "hursttabs@hurstsolutions.io",
       "strict_min_version": "142.0",
       "data_collection_permissions": { "required": ["none"] }
     }
@@ -17,7 +17,7 @@
     "type": "module"
   },
   "action": {
-    "default_title": "ZenTabs",
+    "default_title": "HurstTabs",
     "default_popup": "src/popup.html",
     "default_icon": { "16": "icons/icon.svg", "32": "icons/icon.svg", "48": "icons/icon.svg" }
   },

@@ -1,4 +1,4 @@
-// Pure decision logic for ZenTabs. No browser APIs here so it can be unit tested.
+// Pure decision logic for HurstTabs. No browser APIs here so it can be unit tested.
 
 export const HOUR_MS = 60 * 60 * 1000;
 export const MIN_HOURS = 0.25;
