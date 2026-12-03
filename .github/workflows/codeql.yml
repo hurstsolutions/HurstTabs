@@ -15,6 +15,7 @@ jobs:
   analyze:
     runs-on: ubuntu-latest
     permissions:
+      security-events: write
       contents: read
       actions: read
     steps:
@@ -25,11 +26,9 @@ jobs:
         with:
           languages: javascript-typescript
           queries: security-extended
-      # Private repo without GitHub Advanced Security: results can't be uploaded to
-      # the Security tab, so check the SARIF here and fail the job on any finding.
+      # Results go to the repo's Security tab; the job also fails on any finding.
       - uses: github/codeql-action/analyze@v3
         with:
-          upload: never
           output: sarif-results
       - name: Fail on CodeQL findings
         run: |

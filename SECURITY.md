@@ -20,10 +20,10 @@ Run on every push and pull request, and **weekly on a schedule**:
 | Code scanning | GitHub CodeQL (`security-extended` queries); the job fails on any finding |
 | DOM-injection sinks, eval | ESLint + `eslint-plugin-no-unsanitized` |
 | Extension manifest/API misuse | Mozilla `addons-linter` via `web-ext lint` |
-| Committed secrets | `.gitignore` excludes `.env`, build artifacts. GitHub secret scanning needs a public repo or Advanced Security |
+| Committed secrets | GitHub secret scanning + push protection |
 
 Locally: `npm run security`.
 
 ## Reporting
 
-Please open a private security advisory on this repository.
+Please report vulnerabilities privately via **Security → Report a vulnerability** on this repository, not in a public issue.
